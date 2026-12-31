@@ -1,0 +1,11 @@
+{
+  "default_site": "US",
+  "user_agent": "MySellerTool/1.0 (Language=Python)",
+  "stores": {
+    "shop1": {
+      "name": "我的店",
+      "browser": "这个店平时用的浏览器里",
+      "sites": ["US", "CA", "MX"]
+    }
+  }
+}

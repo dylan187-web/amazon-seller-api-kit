@@ -1,0 +1,25 @@
+{
+  "说明": "测试用的虚构配置，和任何真实店铺无关",
+  "default_site": "JP",
+  "user_agent": "TestTool/1.0 (Language=Python)",
+  "stores": {
+    "shop1": {
+      "name": "shop1",
+      "sites": [
+        "JP",
+        "US",
+        "CA",
+        "MX"
+      ]
+    },
+    "shop2": {
+      "name": "二号店",
+      "sites": [
+        "JP",
+        "US",
+        "IN",
+        "TR"
+      ]
+    }
+  }
+}

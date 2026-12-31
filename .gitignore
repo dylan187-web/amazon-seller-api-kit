@@ -1,0 +1,23 @@
+# 你自己的店铺配置、授权清单、查回来的数据和流水，全在这里，不进 git
+/local/
+
+# 万一存到了外面，也不进 git
+*stores*.json*
+!stores.example.json
+!tests/stores.test.json
+.env
+.env.*
+*授权清单*
+*操作流水*
+*事件记录*
+*.csv*
+*.bak
+*.old
+*.swp
+*~
+*_[0-9][0-9][0-9][0-9][0-9][0-9][0-9][0-9]_[0-9][0-9][0-9][0-9][0-9][0-9]*.json*
+*.xlsx
+/数据/
+
+__pycache__/
+.DS_Store
