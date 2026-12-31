@@ -26,7 +26,7 @@ https://github.com/dylan187-web/amazon-seller-api-kit
 | | 店铺接口（SP-API） | 广告接口（Ads API） |
 |---|---|---|
 | 能查什么 | 库存、销量、流量、转化率、商品、退货、结算、费用 | 广告活动、关键词、搜索词、广告位的花费和销售额 |
-| 申请教程 | [docs/01](docs/01-申请店铺接口.md) | [docs/02](docs/02-申请广告接口.md) |
+| 申请教程 | [docs/01](docs/01-sp-api.md) | [docs/02](docs/02-ads-api.md) |
 | 我等了多久 | 当天 | 约一个半小时 |
 | 授权几次 | 每个卖家账号一次：北美、欧洲、日本、澳洲、沙特、阿联酋各算各的 | 我点一次，全部站点都通了 |
 | 多久续一次 | 客户端密钥 180 天内换一次 | 授权 365 天点一次“允许” |
@@ -68,7 +68,7 @@ mkdir -p local && cp stores.example.json local/stores.json
 
 想让 AI 直接用，把 [skill/SKILL.md](skill/SKILL.md) 交给它（Claude Code、Codex 这类能跑命令的 AI 都行）。
 
-更多用法看 [docs/03-工具怎么用.md](docs/03-工具怎么用.md)。
+更多用法看 [docs/03-usage.md](docs/03-usage.md)。
 
 ## 钥匙放在哪
 

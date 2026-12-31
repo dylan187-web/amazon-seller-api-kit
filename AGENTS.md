@@ -12,10 +12,10 @@
 
 | 他要做什么 | 读哪份 |
 |---|---|
-| 申请店铺接口 | `docs/01-申请店铺接口.md` |
-| 申请广告接口 | `docs/02-申请广告接口.md` |
-| 已经接通，想查数 | `skill/SKILL.md`、`docs/03-工具怎么用.md` |
-| 安全题里的应急预案 | `docs/安全事件处理预案-模板.md` |
+| 申请店铺接口 | `docs/01-sp-api.md` |
+| 申请广告接口 | `docs/02-ads-api.md` |
+| 已经接通，想查数 | `skill/SKILL.md`、`docs/03-usage.md` |
+| 安全题里的应急预案 | `docs/security-plan-template.md` |
 
 ## 怎么带
 
